@@ -104,7 +104,7 @@ const Dashboard = () => {
                 <div className="lg:col-span-2">
                     <h2 className="text-xl font-bold text-gray-800 mb-4">Expense Records</h2>
                     {expenses.length === 0 ? (
-                        <div className="bg-gray-50 text-center py-12 rounded-xl border border-dashed text-gray-500">Koi expenses nahi hain filhal. Form use karke add karein!</div>
+                        <div className="bg-gray-50 text-center py-12 rounded-xl border border-dashed text-gray-500">There are no expenses to display. Use the form to add some!</div>
                     ) : (
                         <div className="space-y-3">
                             {expenses.map((item) => (

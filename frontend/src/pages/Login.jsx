@@ -46,7 +46,7 @@ const Login = () => {
                     </div>
                     <button type="submit" className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 rounded-lg transition duration-200">Sign In</button>
                 </form>
-                <p className="text-sm text-center text-gray-600 mt-4">Account nahi hai? <Link to="/register" className="text-indigo-600 font-semibold hover:underline">Register yahan karein</Link></p>
+                <p className="text-sm text-center text-gray-600 mt-4">Account Doesn't exist? <Link to="/register" className="text-indigo-600 font-semibold hover:underline">Register for New User</Link></p>
             </div>
         </div>
     );

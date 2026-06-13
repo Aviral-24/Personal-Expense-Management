@@ -49,7 +49,7 @@ const Register = () => {
                     </div>
                     <button type="submit" className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2.5 rounded-lg transition">Register</button>
                 </form>
-                <p className="text-sm text-center text-gray-600 mt-4">Pehle se account hai? <Link to="/login" className="text-indigo-600 font-semibold hover:underline">Log In karein</Link></p>
+                <p className="text-sm text-center text-gray-600 mt-4">Already have an account? <Link to="/login" className="text-indigo-600 font-semibold hover:underline">Log In here</Link></p>
             </div>
         </div>
     );
